@@ -31,6 +31,7 @@ mod group_by;
 mod join;
 mod operations;
 mod pinned;
+mod reduction;
 mod scalar;
 mod sort;
 mod stream;
@@ -53,6 +54,7 @@ pub use operations::{apply_boolean_mask, cast, gather, gather_unchecked, slice_c
 #[allow(deprecated)]
 pub use pinned::synchronize_default_stream;
 pub use pinned::{pin_record_batch, synchronize_execution_stream, PinnedHostBuffer};
+pub use reduction::ReduceAggregation;
 pub use scalar::CuDFScalar;
 pub use sort::{sort, sort_by_all, stable_sorted_order, SortOrder};
 pub use stream::{
